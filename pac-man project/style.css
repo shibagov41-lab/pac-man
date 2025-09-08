@@ -1,0 +1,8 @@
+body{
+   text-align: center; 
+   background-image: url("881338.jpg");
+   background-size: cover;
+}
+#board{
+    background-color: black;
+}
